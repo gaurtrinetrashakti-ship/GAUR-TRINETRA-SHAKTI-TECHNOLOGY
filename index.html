@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,125 +29,245 @@ body{
 }
 a{text-decoration:none;color:inherit}
 .container{width:min(1150px,92%);margin:auto}
+
 header{
-  position:sticky;top:0;z-index:100;
+  position:sticky;
+  top:0;
+  z-index:100;
   background:rgba(255,248,237,.97);
   border-bottom:1px solid var(--border);
 }
 .nav{
-  min-height:76px;display:flex;align-items:center;
-  justify-content:space-between;gap:20px;
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
 .brand{display:flex;align-items:center;gap:12px}
 .logo{
-  width:48px;height:48px;border-radius:12px;
-  background:var(--maroon);color:var(--gold);
-  display:grid;place-items:center;font-size:24px;
-  font-weight:bold;border:2px solid var(--gold);
+  width:48px;
+  height:48px;
+  border-radius:12px;
+  background:var(--maroon);
+  color:var(--gold);
+  display:grid;
+  place-items:center;
+  font-size:24px;
+  font-weight:bold;
+  border:2px solid var(--gold);
 }
-.brand h2{font-size:16px;color:var(--maroon);line-height:1.3}
-.brand small{color:var(--muted);font-size:10px;letter-spacing:1px}
-nav{display:flex;gap:22px;align-items:center}
+.brand h2{
+  font-size:16px;
+  color:var(--maroon);
+  line-height:1.3;
+}
+.brand small{
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:1px;
+}
+nav{display:flex;gap:20px;align-items:center}
 nav a{font-size:13px;font-weight:600}
 nav a:hover{color:var(--saffron)}
 .menu-btn{
-  display:none;background:var(--maroon);color:white;
-  border:0;padding:9px 13px;border-radius:7px;
+  display:none;
+  background:var(--maroon);
+  color:white;
+  border:0;
+  padding:9px 13px;
+  border-radius:7px;
+  cursor:pointer;
 }
+
 .hero{
   background:linear-gradient(120deg,#501620,#70202D 60%,#914C35);
-  color:white;padding:75px 0;
-  position:relative;overflow:hidden;
+  color:white;
+  padding:75px 0;
+  position:relative;
+  overflow:hidden;
 }
-.hero-content{max-width:780px;text-align:center;margin:auto}
-.auspicious{color:var(--gold);font-weight:bold;letter-spacing:3px}
-.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.2;margin:20px 0}
+.hero-content{
+  max-width:780px;
+  text-align:center;
+  margin:auto;
+}
+.auspicious{
+  color:var(--gold);
+  font-weight:bold;
+  letter-spacing:3px;
+}
+.hero h1{
+  font-size:clamp(30px,5vw,54px);
+  line-height:1.2;
+  margin:20px 0;
+}
 .hero h1 span{color:var(--gold)}
-.hero p{max-width:650px;margin:0 auto 28px;color:#F8E9D7}
+.hero p{
+  max-width:650px;
+  margin:0 auto 28px;
+  color:#F8E9D7;
+}
 .btn{
-  display:inline-block;padding:12px 23px;border-radius:7px;
-  font-weight:bold;margin:5px;transition:.2s;
+  display:inline-block;
+  padding:12px 23px;
+  border-radius:7px;
+  font-weight:bold;
+  margin:5px;
+  transition:.2s;
 }
 .btn-gold{background:var(--gold);color:#38251F}
 .btn-outline{border:1px solid var(--gold);color:white}
 .btn:hover{transform:translateY(-2px)}
 .banner-placeholder{
-  margin:35px auto 0;max-width:900px;min-height:110px;
-  border:1px dashed #D5AA55;border-radius:12px;
-  display:grid;place-items:center;color:#F4DDAA;
-  background:rgba(255,255,255,.06);padding:20px;
+  margin:35px auto 0;
+  max-width:900px;
+  min-height:110px;
+  border:1px dashed #D5AA55;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  color:#F4DDAA;
+  background:rgba(255,255,255,.06);
+  padding:20px;
 }
+
 section{padding:75px 0}
 .section-title{text-align:center;margin-bottom:38px}
-.section-title small{color:var(--saffron);font-weight:bold;letter-spacing:2px}
-.section-title h2{font-size:32px;color:var(--maroon);margin:8px 0}
+.section-title small{
+  color:var(--saffron);
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.section-title h2{
+  font-size:32px;
+  color:var(--maroon);
+  margin:8px 0;
+}
 .section-title p{color:var(--muted)}
+
 .about-grid{
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:35px;align-items:center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
 }
 .about-card{
-  background:white;padding:30px;border:1px solid var(--border);
-  border-radius:16px;box-shadow:0 8px 25px #70202D0B;
+  background:white;
+  padding:30px;
+  border:1px solid var(--border);
+  border-radius:16px;
+  box-shadow:0 8px 25px #70202D0B;
 }
 .about-symbol{
-  min-height:260px;background:var(--maroon);
-  border-radius:16px;display:grid;place-items:center;
-  color:var(--gold);font-size:65px;
+  min-height:260px;
+  background:var(--maroon);
+  border-radius:16px;
+  display:grid;
+  place-items:center;
+  color:var(--gold);
+  font-size:65px;
   border:5px solid var(--gold);
 }
-.about-card h3{color:var(--maroon);font-size:23px;margin-bottom:12px}
+.about-card h3{
+  color:var(--maroon);
+  font-size:23px;
+  margin-bottom:12px;
+}
 .about-card p{color:var(--muted)}
+
 .grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
 }
 .product{
-  background:white;padding:25px;border-radius:14px;
-  border:1px solid var(--border);transition:.25s;
+  background:white;
+  padding:25px;
+  border-radius:14px;
+  border:1px solid var(--border);
+  transition:.25s;
 }
-.product:hover{transform:translateY(-5px);box-shadow:0 12px 28px #70202D12}
+.product:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 28px #70202D12;
+}
 .product-icon{
-  width:52px;height:52px;background:#F8ECDD;
-  display:grid;place-items:center;border-radius:12px;
-  font-size:25px;margin-bottom:16px;
+  width:52px;
+  height:52px;
+  background:#F8ECDD;
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  font-size:25px;
+  margin-bottom:16px;
 }
 .product h3{color:var(--maroon);margin-bottom:8px}
 .product p{font-size:14px;color:var(--muted)}
 .tag{
-  display:inline-block;margin-top:15px;
-  background:#F8ECDD;color:var(--maroon);
-  border-radius:20px;padding:4px 12px;font-size:11px;
+  display:inline-block;
+  margin-top:15px;
+  background:#F8ECDD;
+  color:var(--maroon);
+  border-radius:20px;
+  padding:4px 12px;
+  font-size:11px;
 }
+.all-products{text-align:center;margin-top:30px}
+
 .values{background:#F7EDDF}
 .value{text-align:center;padding:25px}
 .value h3{color:var(--maroon);margin:10px 0}
 .value-icon{font-size:35px;color:var(--saffron)}
+
 .contact-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:25px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
 }
 .contact-card{
-  background:white;border:1px solid var(--border);
-  padding:28px;border-radius:14px;
+  background:white;
+  border:1px solid var(--border);
+  padding:28px;
+  border-radius:14px;
 }
 .contact-card h3{color:var(--maroon);margin-bottom:12px}
 .contact-card p{color:var(--muted);margin:8px 0}
 .contact-card a{color:var(--maroon);font-weight:bold}
-footer{background:#501620;color:#F8E9D7;padding:42px 0 20px}
+
+footer{
+  background:#501620;
+  color:#F8E9D7;
+  padding:42px 0 20px;
+}
 .footer-grid{
-  display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:30px;
 }
 footer h3,footer h4{color:var(--gold);margin-bottom:12px}
 footer p,footer a{font-size:13px;color:#E9D6C8}
 .footer-links{display:grid;gap:7px}
+footer a:hover{color:var(--gold)}
 .copyright{
-  border-top:1px solid #FFFFFF25;margin-top:30px;
-  padding-top:17px;text-align:center;font-size:12px;
+  border-top:1px solid #FFFFFF25;
+  margin-top:30px;
+  padding-top:17px;
+  text-align:center;
+  font-size:12px;
 }
+
 @media(max-width:800px){
   nav{
-    display:none;position:absolute;top:76px;left:0;right:0;
-    background:var(--cream);padding:20px;
-    flex-direction:column;align-items:flex-start;
+    display:none;
+    position:absolute;
+    top:76px;
+    left:0;
+    right:0;
+    background:var(--cream);
+    padding:20px;
+    flex-direction:column;
+    align-items:flex-start;
     border-bottom:1px solid var(--border);
   }
   nav.open{display:flex}
@@ -170,36 +289,49 @@ footer p,footer a{font-size:13px;color:#E9D6C8}
 
 <header>
  <div class="container nav">
-  <a href="#home" class="brand">
+  <a href="index.html" class="brand">
    <div class="logo">GT</div>
    <div>
     <h2>GAUR TRINETRA SHAKTI</h2>
     <small>TECHNOLOGY</small>
    </div>
   </a>
+
   <nav id="navigation">
-   <a href="#home">Home</a>
-   <a href="#about">About</a>
-   <a href="#products">Our Products</a>
+   <a href="index.html">Home</a>
+   <a href="about.html">About</a>
+   <a href="founder.html">Founder</a>
+   <a href="products.html">Our Products</a>
    <a href="#values">Our Vision</a>
    <a href="#contact">Contact</a>
   </nav>
+
   <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
  </div>
 </header>
 
 <main>
+
 <section class="hero" id="home">
  <div class="container hero-content">
   <div class="auspicious">॥ जय माता दी ॥</div>
+
   <h1>GAUR TRINETRA <span>SHAKTI</span> TECHNOLOGY</h1>
+
   <p>
    Innovation with Purpose. Technology with Trust.
    Creating meaningful digital experiences through
    innovative software and technology solutions.
   </p>
-  <a href="#products" class="btn btn-gold">Explore Our Products</a>
-  <a href="#about" class="btn btn-outline">Discover GTST</a>
+
+  <a href="products.html" class="btn btn-gold">
+   Explore Our Products
+  </a>
+
+  <a href="about.html" class="btn btn-outline">
+   Discover GTST
+  </a>
+
   <div class="banner-placeholder">
    Official Maa Durga Website Banner Will Be Added Here
   </div>
@@ -208,28 +340,38 @@ footer p,footer a{font-size:13px;color:#E9D6C8}
 
 <section id="about">
  <div class="container">
+
   <div class="section-title">
    <small>WHO WE ARE</small>
    <h2>About GTST</h2>
    <p>Our identity, purpose and commitment to innovation.</p>
   </div>
+
   <div class="about-grid">
    <div class="about-symbol">ॐ</div>
+
    <div class="about-card">
     <h3>Technology for a Better Tomorrow</h3>
+
     <p>
      GAUR TRINETRA SHAKTI TECHNOLOGY is an independent
      technology initiative focused on creating useful,
      reliable and accessible digital products.
     </p>
+
     <p style="margin-top:12px">
      Our goal is to bring practical technology solutions
      to everyday users through thoughtful design,
      innovation and continuous improvement.
     </p>
+
     <p style="margin-top:18px">
      <strong>॥ जय माता दी ॥</strong>
     </p>
+
+    <a href="about.html" class="btn btn-gold">
+     Read More About Us
+    </a>
    </div>
   </div>
  </div>
@@ -237,123 +379,177 @@ footer p,footer a{font-size:13px;color:#E9D6C8}
 
 <section id="products" style="background:#FCF3E7">
  <div class="container">
+
   <div class="section-title">
    <small>OUR DIGITAL ECOSYSTEM</small>
    <h2>Our Products</h2>
    <p>Discover applications developed under the GTST brand.</p>
   </div>
+
   <div class="grid">
+
    <article class="product">
     <div class="product-icon">📄</div>
     <h3>GAUR TEXTIFY</h3>
     <p>Text extraction and document productivity solutions.</p>
-    <span class="tag">Product</span>
+    <span class="tag">GTST Product</span>
    </article>
+
    <article class="product">
     <div class="product-icon">📊</div>
     <h3>GAUR SLIDES</h3>
     <p>Presentation creation and slide productivity tools.</p>
-    <span class="tag">Product</span>
+    <span class="tag">GTST Product</span>
    </article>
+
    <article class="product">
     <div class="product-icon">📐</div>
     <h3>GAUR DWG VIEWER</h3>
     <p>Engineering drawing viewing and document support.</p>
-    <span class="tag">Product</span>
+    <span class="tag">GTST Product</span>
    </article>
+
    <article class="product">
     <div class="product-icon">📚</div>
     <h3>GAUR NOTES PRO</h3>
     <p>Digital note-taking and personal knowledge management.</p>
-    <span class="tag">Product</span>
+    <span class="tag">GTST Product</span>
    </article>
+
    <article class="product">
     <div class="product-icon">📷</div>
     <h3>GAUR SCANORA</h3>
     <p>Document scanning and image-based productivity.</p>
-    <span class="tag">Product</span>
+    <span class="tag">GTST Product</span>
    </article>
+
    <article class="product">
-    <div class="product-icon">📁</div>
+    <div class="product-icon">🌐</div>
     <h3>More GAUR Apps</h3>
     <p>Explore our growing ecosystem of digital applications.</p>
-    <span class="tag">Coming Soon</span>
+    <span class="tag">Explore Catalogue</span>
    </article>
+
   </div>
+
+  <div class="all-products">
+   <a href="products.html" class="btn btn-gold">
+    View All 37 Products →
+   </a>
+  </div>
+
  </div>
 </section>
 
 <section class="values" id="values">
  <div class="container">
+
   <div class="section-title">
    <small>OUR COMMITMENT</small>
    <h2>Our Vision & Values</h2>
    <p>Principles that guide our technology journey.</p>
   </div>
+
   <div class="grid">
+
    <div class="value">
     <div class="value-icon">✦</div>
     <h3>Innovation</h3>
     <p>Creating thoughtful and practical digital solutions.</p>
    </div>
+
    <div class="value">
     <div class="value-icon">◆</div>
     <h3>Quality</h3>
     <p>Focusing on usability, reliability and improvement.</p>
    </div>
+
    <div class="value">
     <div class="value-icon">♥</div>
     <h3>Trust</h3>
     <p>Building technology with responsibility and transparency.</p>
    </div>
+
   </div>
  </div>
 </section>
 
 <section id="contact">
  <div class="container">
+
   <div class="section-title">
    <small>GET IN TOUCH</small>
    <h2>Contact Us</h2>
    <p>Connect with GAUR TRINETRA SHAKTI TECHNOLOGY.</p>
   </div>
+
   <div class="contact-grid">
+
    <div class="contact-card">
     <h3>Official Contact</h3>
-    <p><strong>Organization:</strong><br>
-    GAUR TRINETRA SHAKTI TECHNOLOGY</p>
-    <p><strong>Email:</strong><br>
-    <a href="mailto:gaurtrinetrashakti@gmail.com">gaurtrinetrashakti@gmail.com</a></p>
-    <p><strong>Website:</strong><br>
-    Official GTST Website</p>
+
+    <p>
+     <strong>Organization:</strong><br>
+     GAUR TRINETRA SHAKTI TECHNOLOGY
+    </p>
+
+    <p>
+     <strong>Email:</strong><br>
+     <a href="mailto:gaurtrinetrashakti@gmail.com">
+      gaurtrinetrashakti@gmail.com
+     </a>
+    </p>
+
+    <p>
+     <strong>Website:</strong><br>
+     Official GTST Website
+    </p>
    </div>
+
    <div class="contact-card">
     <h3>Connect With Us</h3>
-    <p>For product information, support and general enquiries, contact us through our official email address.</p>
-    <a class="btn btn-gold" href="mailto:gaurtrinetrashakti@gmail.com">Send an Email</a>
+
+    <p>
+     For product information, support and general enquiries,
+     contact us through our official email address.
+    </p>
+
+    <a class="btn btn-gold"
+       href="mailto:gaurtrinetrashakti@gmail.com">
+       Send an Email
+    </a>
    </div>
+
   </div>
  </div>
 </section>
+
 </main>
 
 <footer>
  <div class="container">
+
   <div class="footer-grid">
+
    <div>
     <h3>GAUR TRINETRA SHAKTI TECHNOLOGY</h3>
     <p>Innovation with Purpose. Technology with Trust.</p>
-    <p style="margin-top:12px;color:#D5AA55">॥ जय माता दी ॥</p>
+    <p style="margin-top:12px;color:#D5AA55">
+     ॥ जय माता दी ॥
+    </p>
    </div>
+
    <div>
     <h4>Quick Links</h4>
     <div class="footer-links">
-     <a href="#home">Home</a>
-     <a href="#about">About Us</a>
-     <a href="#products">Our Products</a>
+     <a href="index.html">Home</a>
+     <a href="about.html">About Us</a>
+     <a href="founder.html">Founder</a>
+     <a href="products.html">Our Products</a>
      <a href="#contact">Contact</a>
     </div>
    </div>
+
    <div>
     <h4>Legal</h4>
     <div class="footer-links">
@@ -361,11 +557,15 @@ footer p,footer a{font-size:13px;color:#E9D6C8}
      <a href="terms.html">Terms & Conditions</a>
     </div>
    </div>
+
   </div>
+
   <div class="copyright">
-   © <span id="year"></span> GAUR TRINETRA SHAKTI TECHNOLOGY. All Rights Reserved.
+   © <span id="year"></span> GAUR TRINETRA SHAKTI TECHNOLOGY.
+   All Rights Reserved.
    <br>॥ जय माता दी ॥
   </div>
+
  </div>
 </footer>
 
@@ -373,7 +573,10 @@ footer p,footer a{font-size:13px;color:#E9D6C8}
 function toggleMenu(){
  document.getElementById('navigation').classList.toggle('open');
 }
-document.getElementById('year').textContent=new Date().getFullYear();
+
+document.getElementById('year').textContent =
+ new Date().getFullYear();
+
 document.querySelectorAll('#navigation a').forEach(link=>{
  link.addEventListener('click',()=>{
   document.getElementById('navigation').classList.remove('open');
