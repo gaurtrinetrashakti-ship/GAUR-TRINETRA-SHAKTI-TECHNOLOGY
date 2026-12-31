@@ -233,7 +233,7 @@ const products = [
     icon:"📽️",
     category:"Office, Documents & Productivity",
     status:"AVAILABLE NOW",
-    downloadUrl:"https://github.com/gaurtrinetrashakti-ship/GAUR-APK-DOWNLOADS/releases/tag/v3.0.0"
+    downloadUrl:"https://github.com/gaurtrinetrashakti-ship/GAUR-APK-DOWNLOADS/releases/download/v3.0.0/com.gaur.slides_3.0.0.1.apk"
   },
   {name:"POSTORA",icon:"✉️",category:"Office, Documents & Productivity"},
 
@@ -325,7 +325,6 @@ function renderProducts(query = "") {
         download.className = "download-btn";
         download.href = p.downloadUrl;
         download.textContent = "Download APK";
-        download.target = "_blank";
         download.rel = "noopener noreferrer";
         info.appendChild(download);
       }
