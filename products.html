@@ -125,6 +125,23 @@ nav a:hover {color:var(--gold)}
   font-weight:bold;
   letter-spacing:.6px;
 }
+.download-btn {
+  display:inline-block;
+  margin-top:10px;
+  padding:8px 13px;
+  background:#70202D;
+  color:#FFFFFF;
+  border:1px solid #D5AA55;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:bold;
+  transition:.2s;
+}
+.download-btn:hover {
+  background:#8C3541;
+  border-color:#D5AA55;
+}
 .empty {
   display:none;
   text-align:center;
@@ -211,7 +228,13 @@ const products = [
   {name:"GAUR NOTEVIA",icon:"📓",category:"Office, Documents & Productivity"},
   {name:"GAUR WORD READER",icon:"📄",category:"Office, Documents & Productivity"},
   {name:"GAUR TEXTIFY",icon:"🔤",category:"Office, Documents & Productivity"},
-  {name:"GAUR SLIDES",icon:"📽️",category:"Office, Documents & Productivity"},
+  {
+    name:"GAUR SLIDES",
+    icon:"📽️",
+    category:"Office, Documents & Productivity",
+    status:"AVAILABLE NOW",
+    downloadUrl:"https://github.com/gaurtrinetrashakti-ship/GAUR-APK-DOWNLOADS/releases/tag/v3.0.0"
+  },
   {name:"POSTORA",icon:"✉️",category:"Office, Documents & Productivity"},
 
   {name:"TRINETRA AI ESTIMATOR",icon:"🧮",category:"Civil Engineering & Construction"},
@@ -296,6 +319,17 @@ function renderProducts(query = "") {
 
       info.appendChild(name);
       info.appendChild(status);
+
+      if (p.downloadUrl) {
+        const download = document.createElement("a");
+        download.className = "download-btn";
+        download.href = p.downloadUrl;
+        download.textContent = "Download APK";
+        download.target = "_blank";
+        download.rel = "noopener noreferrer";
+        info.appendChild(download);
+      }
+
       card.appendChild(icon);
       card.appendChild(info);
       grid.appendChild(card);
