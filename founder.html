@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#70202D">
+  <meta name="description" content="Meet Mr. Vijay N. Gaur, Founder of GAUR TRINETRA SHAKTI TECHNOLOGY.">
+  <title>Founder | GAUR TRINETRA SHAKTI TECHNOLOGY</title>
+
+  <style>
+    :root {
+      --maroon:#70202D;
+      --gold:#D5AA55;
+      --saffron:#F28C28;
+      --cream:#FFF8ED;
+      --white:#FFFFFF;
+      --text:#38251F;
+      --muted:#76665F;
+    }
+
+    * { box-sizing:border-box; }
+
+    body {
+      margin:0;
+      font-family:Arial,sans-serif;
+      background:var(--cream);
+      color:var(--text);
+      line-height:1.75;
+    }
+
+    header {
+      background:var(--maroon);
+      color:white;
+      padding:15px 6%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .brand {
+      font-weight:800;
+      font-size:16px;
+    }
+
+    nav {
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+    }
+
+    nav a {
+      color:white;
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    nav a:hover { color:var(--gold); }
+
+    .hero {
+      text-align:center;
+      padding:55px 20px;
+      background:linear-gradient(135deg,#70202D,#913D47);
+      color:white;
+      border-bottom:5px solid var(--gold);
+    }
+
+    .hero .blessing {
+      color:#FFD88A;
+      font-weight:bold;
+    }
+
+    .hero h1 {
+      font-size:clamp(30px,5vw,46px);
+      margin:8px 0;
+    }
+
+    .hero p {
+      color:#FFF0DC;
+      max-width:700px;
+      margin:auto;
+    }
+
+    main {
+      max-width:1050px;
+      margin:auto;
+      padding:35px 20px 60px;
+    }
+
+    .profile {
+      display:grid;
+      grid-template-columns:280px 1fr;
+      gap:30px;
+      align-items:center;
+      background:white;
+      padding:28px;
+      border:1px solid #EADBC8;
+      border-radius:16px;
+      box-shadow:0 6px 20px rgba(56,37,31,.06);
+    }
+
+    .photo-frame {
+      min-height:330px;
+      border:3px solid var(--gold);
+      border-radius:14px;
+      background:linear-gradient(145deg,#FFF1D9,#F4E1C8);
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+      color:var(--maroon);
+    }
+
+    .photo-frame .symbol {
+      font-size:55px;
+      margin-bottom:10px;
+    }
+
+    .photo-frame strong {
+      font-size:17px;
+    }
+
+    .photo-frame small {
+      margin-top:6px;
+      color:var(--muted);
+    }
+
+    .profile h2 {
+      color:var(--maroon);
+      font-size:29px;
+      margin:0 0 4px;
+    }
+
+    .role {
+      color:#A66D20;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .tag {
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:20px;
+      background:#FFF1D9;
+      color:var(--maroon);
+      font-size:13px;
+      margin:4px 4px 4px 0;
+      border:1px solid #E8D2A6;
+    }
+
+    section {
+      background:white;
+      margin-top:23px;
+      padding:28px;
+      border-radius:14px;
+      border:1px solid #EADBC8;
+      box-shadow:0 5px 18px rgba(56,37,31,.04);
+    }
+
+    section h2 {
+      color:var(--maroon);
+      margin:0 0 10px;
+      font-size:23px;
+    }
+
+    .accent {
+      width:65px;
+      height:4px;
+      background:var(--saffron);
+      border-radius:5px;
+      margin:10px 0 20px;
+    }
+
+    .stats {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+      gap:14px;
+      margin-top:20px;
+    }
+
+    .stat {
+      background:var(--cream);
+      border:1px solid #EADBC8;
+      border-left:4px solid var(--gold);
+      padding:18px;
+      border-radius:10px;
+    }
+
+    .stat strong {
+      display:block;
+      color:var(--maroon);
+      font-size:21px;
+    }
+
+    .stat span {
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .journey {
+      border-left:3px solid var(--gold);
+      padding-left:20px;
+      margin:15px 0;
+    }
+
+    .journey h3 {
+      color:var(--maroon);
+      margin:0 0 5px;
+    }
+
+    .quote {
+      background:#FFF1D9;
+      border:1px solid var(--gold);
+      text-align:center;
+      padding:30px;
+      border-radius:14px;
+      margin-top:23px;
+    }
+
+    .quote h2 { color:var(--maroon); }
+
+    .quote p {
+      font-size:18px;
+      font-style:italic;
+    }
+
+    .btn {
+      display:inline-block;
+      background:var(--maroon);
+      color:white;
+      text-decoration:none;
+      padding:11px 22px;
+      border-radius:7px;
+      margin:8px 5px;
+      font-weight:bold;
+    }
+
+    footer {
+      background:var(--maroon);
+      color:#FFF8ED;
+      text-align:center;
+      padding:22px 15px;
+      font-size:13px;
+    }
+
+    footer a {
+      color:#FFD88A;
+      text-decoration:none;
+      margin:0 7px;
+    }
+
+    @media(max-width:700px) {
+      header { justify-content:center; text-align:center; }
+      nav { justify-content:center; }
+      .profile { grid-template-columns:1fr; }
+      .photo-frame { min-height:280px; }
+      section { padding:21px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">GAUR TRINETRA SHAKTI TECHNOLOGY</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="founder.html">Founder</a>
+    <a href="products.html">Our Products</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="blessing">॥ जय माता दी ॥</div>
+  <h1>Meet Our Founder</h1>
+  <p>The person and vision behind GAUR TRINETRA SHAKTI TECHNOLOGY.</p>
+</div>
+
+<main>
+
+  <div class="profile">
+    <div class="photo-frame">
+      <div class="symbol">✦</div>
+      <strong>Founder Photograph</strong>
+      <small>Personal photograph will be added here later.</small>
+    </div>
+
+    <div>
+      <h2>Mr. Vijay N. Gaur</h2>
+      <div class="role">Founder — GAUR TRINETRA SHAKTI TECHNOLOGY</div>
+
+      <p>
+        A Civil Engineering professional with over 8 years of experience,
+        interested in technology, innovation and practical digital solutions.
+      </p>
+
+      <span class="tag">B.Tech Civil Engineering</span>
+      <span class="tag">8+ Years Experience</span>
+      <span class="tag">Founder & Creator</span>
+    </div>
+  </div>
+
+  <section>
+    <h2>Professional Profile</h2>
+    <div class="accent"></div>
+
+    <p>
+      Mr. Vijay N. Gaur is the founder of GAUR TRINETRA SHAKTI TECHNOLOGY.
+      He holds a B.Tech degree in Civil Engineering and brings more than
+      eight years of professional experience in the Civil Engineering field.
+    </p>
+
+    <p>
+      His professional background has provided experience in a field where
+      planning, practical thinking, attention to detail and problem-solving
+      are important. These values also guide the approach behind GTST.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>B.Tech</strong>
+        <span>Educational Qualification</span>
+      </div>
+      <div class="stat">
+        <strong>Civil Engineering</strong>
+        <span>Professional Field</span>
+      </div>
+      <div class="stat">
+        <strong>8+ Years</strong>
+        <span>Professional Experience</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>My Professional Journey</h2>
+    <div class="accent"></div>
+
+    <div class="journey">
+      <h3>Education</h3>
+      <p>
+        Completed B.Tech in Civil Engineering, building an academic
+        foundation in engineering principles and technical problem-solving.
+      </p>
+    </div>
+
+    <div class="journey">
+      <h3>Professional Experience</h3>
+      <p>
+        More than eight years of experience in the Civil Engineering field.
+        This professional journey has strengthened the importance of
+        practical thinking, planning and attention to detail.
+      </p>
+    </div>
+
+    <div class="journey">
+      <h3>Interest in Technology</h3>
+      <p>
+        Alongside his professional background, an interest in technology
+        and digital solutions has encouraged the exploration of software
+        products and useful applications.
+      </p>
+    </div>
+
+    <div class="journey">
+      <h3>GAUR TRINETRA SHAKTI TECHNOLOGY</h3>
+      <p>
+        GTST represents an effort to bring practical ideas into the digital
+        world through applications and technology-focused initiatives.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why GTST?</h2>
+    <div class="accent"></div>
+
+    <p>
+      GAUR TRINETRA SHAKTI TECHNOLOGY was established with the vision of
+      exploring useful digital solutions and developing products that
+      address practical needs.
+    </p>
+
+    <p>
+      The focus is on creating applications that are understandable,
+      convenient and thoughtfully designed. GTST aims to keep learning,
+      improving and building products with users in mind.
+    </p>
+  </section>
+
+  <section>
+    <h2>Vision & Mission</h2>
+    <div class="accent"></div>
+
+    <h3 style="color:#70202D;">My Vision</h3>
+    <p>
+      To build a growing technology initiative known for useful digital
+      products, continuous improvement and a responsible approach to
+      innovation.
+    </p>
+
+    <h3 style="color:#70202D;">My Mission</h3>
+    <p>
+      To explore practical ideas and develop software solutions that make
+      everyday digital tasks easier, while maintaining a focus on usability,
+      quality and user needs.
+    </p>
+  </section>
+
+  <section>
+    <h2>Our Guiding Values</h2>
+    <div class="accent"></div>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>Innovation</strong>
+        <span>Exploring new ideas and practical solutions.</span>
+      </div>
+      <div class="stat">
+        <strong>Quality</strong>
+        <span>Focusing on useful and thoughtfully designed products.</span>
+      </div>
+      <div class="stat">
+        <strong>Integrity</strong>
+        <span>Being honest, responsible and transparent.</span>
+      </div>
+      <div class="stat">
+        <strong>Growth</strong>
+        <span>Learning, improving and building continuously.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote">
+    <h2>A Note from the Founder</h2>
+    <p>
+      "Every useful idea has the potential to become a meaningful solution.
+      Our goal is to keep learning, creating and improving."
+    </p>
+    <strong>— Vijay N. Gaur</strong>
+    <p>॥ जय माता दी ॥</p>
+  </div>
+
+  <section style="text-align:center;">
+    <h2>Explore GAUR TRINETRA SHAKTI TECHNOLOGY</h2>
+    <p>
+      Discover our applications, digital initiatives and the vision
+      behind our work.
+    </p>
+    <a class="btn" href="products.html">Explore Products</a>
+    <a class="btn" href="about.html">About GTST</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>॥ जय माता दी ॥</p>
+  <p>GAUR TRINETRA SHAKTI TECHNOLOGY</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Us</a> |
+    <a href="products.html">Products</a> |
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="terms.html">Terms &amp; Conditions</a>
+  </p>
+  <p>© 2026 GAUR TRINETRA SHAKTI TECHNOLOGY. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
