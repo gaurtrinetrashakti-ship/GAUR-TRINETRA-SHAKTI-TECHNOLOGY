@@ -119,26 +119,19 @@
       border-radius:14px;
       background:linear-gradient(145deg,#FFF1D9,#F4E1C8);
       display:flex;
-      flex-direction:column;
       align-items:center;
       justify-content:center;
-      text-align:center;
-      padding:20px;
-      color:var(--maroon);
+      padding:8px;
+      overflow:hidden;
     }
 
-    .photo-frame .symbol {
-      font-size:55px;
-      margin-bottom:10px;
-    }
-
-    .photo-frame strong {
-      font-size:17px;
-    }
-
-    .photo-frame small {
-      margin-top:6px;
-      color:var(--muted);
+    .founder-photo {
+      display:block;
+      width:100%;
+      height:auto;
+      max-height:420px;
+      object-fit:contain;
+      border-radius:9px;
     }
 
     .profile h2 {
@@ -270,6 +263,7 @@
       nav { justify-content:center; }
       .profile { grid-template-columns:1fr; }
       .photo-frame { min-height:280px; }
+      .founder-photo { max-height:450px; }
       section { padding:21px; }
     }
   </style>
@@ -300,9 +294,13 @@
 
   <div class="profile">
     <div class="photo-frame">
-      <div class="symbol">✦</div>
-      <strong>Founder Photograph</strong>
-      <small>Personal photograph will be added here later.</small>
+      <img
+        class="founder-photo"
+        src="founder-vijay.jpg"
+        alt="Mr. Vijay N. Gaur - Founder of GAUR TRINETRA SHAKTI TECHNOLOGY"
+        loading="eager"
+        decoding="async"
+      >
     </div>
 
     <div>
@@ -316,7 +314,7 @@
 
       <span class="tag">B.Tech Civil Engineering</span>
       <span class="tag">8+ Years Experience</span>
-      <span class="tag">Founder & Creator</span>
+      <span class="tag">Founder &amp; Creator</span>
     </div>
   </div>
 
@@ -409,7 +407,7 @@
   </section>
 
   <section>
-    <h2>Vision & Mission</h2>
+    <h2>Vision &amp; Mission</h2>
     <div class="accent"></div>
 
     <h3 style="color:#70202D;">My Vision</h3>
