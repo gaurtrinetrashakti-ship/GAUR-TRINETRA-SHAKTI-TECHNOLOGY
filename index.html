@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -192,6 +191,7 @@ section{padding:75px 0}
 }
 .about-card p{color:var(--muted)}
 
+/* PRODUCT CARDS */
 .grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -231,6 +231,75 @@ section{padding:75px 0}
 }
 .all-products{text-align:center;margin-top:30px}
 
+/* APK ANALYZER DOWNLOAD SECTION */
+.download-section{
+  background:linear-gradient(135deg,#501620,#70202D 65%,#914C35);
+  color:white;
+  padding:65px 0;
+}
+.download-card{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+  padding:38px 28px;
+  border:2px solid var(--gold);
+  border-radius:18px;
+  background:#FFFFFF0D;
+  box-shadow:0 12px 30px #00000020;
+}
+.download-icon{
+  width:76px;
+  height:76px;
+  margin:0 auto 18px;
+  display:grid;
+  place-items:center;
+  background:#F8ECDD;
+  color:var(--maroon);
+  border:2px solid var(--gold);
+  border-radius:18px;
+  font-size:38px;
+}
+.download-label{
+  display:inline-block;
+  background:#E7F4E9;
+  color:#246B37;
+  border-radius:20px;
+  padding:5px 15px;
+  font-size:12px;
+  font-weight:bold;
+  margin-bottom:15px;
+}
+.download-card h2{
+  color:var(--gold);
+  font-size:clamp(25px,4vw,36px);
+  margin-bottom:12px;
+}
+.download-card p{
+  max-width:650px;
+  margin:0 auto 20px;
+  color:#F8E9D7;
+}
+.download-note{
+  font-size:12px;
+  color:#E9D6C8;
+  margin-top:16px;
+}
+.download-actions{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.btn-download{
+  background:var(--gold);
+  color:#38251F;
+}
+.btn-details{
+  border:1px solid var(--gold);
+  color:white;
+}
+
+/* VALUES */
 .values{background:#F7EDDF}
 .value{text-align:center;padding:25px}
 .value h3{color:var(--maroon);margin:10px 0}
@@ -300,6 +369,9 @@ footer a:hover{color:var(--gold)}
   .banner-container{margin-top:28px;border-radius:9px}
   .logo{width:43px;height:43px}
   .brand h2{font-size:14px}
+  .download-card{padding:30px 18px}
+  .download-actions{flex-direction:column;align-items:stretch}
+  .download-actions .btn{margin:4px 0}
 }
 </style>
 </head>
@@ -463,6 +535,51 @@ footer a:hover{color:var(--gold)}
    <a href="products.html" class="btn btn-gold">
     View All 37 Products →
    </a>
+  </div>
+
+ </div>
+</section>
+
+<!-- GAUR APK ANALYZER DOWNLOAD -->
+<section class="download-section" id="apk-analyzer">
+ <div class="container">
+
+  <div class="download-card">
+
+   <div class="download-icon">📦</div>
+
+   <div class="download-label">● AVAILABLE NOW</div>
+
+   <h2>GAUR APK ANALYZER</h2>
+
+   <p>
+    Analyze Android APK files with a dedicated,
+    offline-focused application from GAUR TRINETRA
+    SHAKTI TECHNOLOGY. Explore app information,
+    permissions and APK details directly on your device.
+   </p>
+
+   <div class="download-actions">
+
+    <a
+     href="https://github.com/gaurtrinetrashakti-ship/GAUR-APK-DOWNLOADS/raw/refs/heads/main/GAUR-APK-Analyzer-release-signed.apk"
+     class="btn btn-download"
+     download>
+     ⬇ Download APK
+    </a>
+
+    <a
+     href="products.html"
+     class="btn btn-details">
+     View Product Details
+    </a>
+
+   </div>
+
+   <div class="download-note">
+    Official GTST Android Application · Signed Release
+   </div>
+
   </div>
 
  </div>
