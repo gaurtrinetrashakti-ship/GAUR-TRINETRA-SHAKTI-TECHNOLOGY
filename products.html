@@ -118,7 +118,12 @@ nav a:hover {color:var(--gold)}
   font-size:25px;
 }
 .product-info {min-width:0}
-.product h3 {font-size:14px;color:var(--text);line-height:1.4;overflow-wrap:anywhere}
+.product h3 {
+  font-size:14px;
+  color:var(--text);
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
 .status {
   display:inline-block;
   margin-top:7px;
@@ -217,8 +222,7 @@ footer a {color:#F5D58E;text-decoration:none}
 </footer>
 
 <script>
-// Official GAUR applications catalog.
-// Add new products here in the future.
+// Official GAUR Applications Catalog
 
 const products = [
   {name:"GAUR BEATX",icon:"🎵",category:"Music & Entertainment"},
@@ -240,8 +244,7 @@ const products = [
     icon:"📦",
     category:"Office, Documents & Productivity",
     status:"AVAILABLE NOW",
-    version:"Signed Release",
-    packageId:"com.gaur.apkanalyzer",
+    version:"Signed Android Release",
     downloadUrl:"https://github.com/gaurtrinetrashakti-ship/GAUR-APK-DOWNLOADS/raw/refs/heads/main/GAUR-APK-Analyzer-release-signed.apk"
   },
 
@@ -337,14 +340,6 @@ function renderProducts(query = "") {
 
       info.appendChild(name);
       info.appendChild(status);
-
-      if (p.packageId) {
-        const packageInfo = document.createElement("p");
-        packageInfo.style.fontSize = "10px";
-        packageInfo.style.marginTop = "5px";
-        packageInfo.textContent = "Package: " + p.packageId;
-        info.appendChild(packageInfo);
-      }
 
       if (p.downloadUrl) {
         const download = document.createElement("a");
